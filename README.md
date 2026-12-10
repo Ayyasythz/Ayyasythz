@@ -3,7 +3,10 @@
   <img alt="Hanif Abyan A, backend engineer working in Go and Rust" src="assets/header-light.svg" width="100%">
 </picture>
 
-<br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ayyasythz/Ayyasythz/output/snake-dark.svg">
+  <img alt="A snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/Ayyasythz/Ayyasythz/output/snake-light.svg" width="100%">
+</picture>
 
 I write services in **Go** and systems in **Rust**. Lately that means order matching engines, terminal tools, and keeping malicious code out of `npm install`.
 
